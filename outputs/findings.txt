@@ -1,0 +1,59 @@
+
+NETFLIX CONTENT TYPE ANALYSIS
+========================================
+
+PROJECT OVERVIEW
+----------------------------------------
+Project: Content Type Analysis Dashboard
+Dataset: Netflix Cleaned Dataset
+Total Records Analyzed: 8,790
+Total Columns: 10
+
+CONTENT DISTRIBUTION
+----------------------------------------
+Total Movies: 6,126
+Total TV Shows: 2,664
+Total Content: 8,790
+
+CONTENT PERCENTAGE
+----------------------------------------
+Movies: 69.69%
+TV Shows: 30.31%
+
+KEY FINDINGS
+----------------------------------------
+1. Movies represent 69.69% of the analyzed dataset.
+
+2. TV Shows account for 30.31% of the total content.
+
+3. Movies are the dominant content type.
+
+4. The dataset contains 3,462 more Movies than TV Shows.
+
+5. Movies exceed TV Shows by 39.38 percentage points.
+
+CONCLUSION
+----------------------------------------
+The analysis shows that Movies make up the majority
+of the Netflix titles in the analyzed dataset.
+
+Movies account for 69.69%, while TV Shows represent
+30.31% of the total records.
+
+The visualizations clearly highlight the difference
+between the two content categories.
+
+OUTPUT FILES
+----------------------------------------
+1. content_distribution.png
+2. content_percentage.png
+
+TOOLS AND TECHNOLOGIES
+----------------------------------------
+Python
+Pandas
+Matplotlib
+Seaborn
+
+========================================
+END OF REPORT
