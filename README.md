@@ -76,7 +76,8 @@ This donut chart displays the percentage share of Movies and TV Shows.
 ### 1. Clone the Repository
 
 ```bash
-git clone YOUR_REPOSITORY_URL
+git clone https://github.com/ishitamehra-create/Auspify_Netflix_Content_Analysis.git
+ 
 ```
 
 ### 2. Navigate to the Project Folder
